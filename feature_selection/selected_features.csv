@@ -1,0 +1,16 @@
+Selected Features
+Destination Port
+Init_Win_bytes_forward
+Fwd IAT Min
+Fwd Header Length
+Fwd Header Length.1
+Flow Duration
+Init_Win_bytes_backward
+Fwd IAT Mean
+Bwd Packet Length Mean
+URG Flag Count
+FIN Flag Count
+Bwd Packet Length Std
+Subflow Bwd Packets
+Flow IAT Mean
+Avg Bwd Segment Size
