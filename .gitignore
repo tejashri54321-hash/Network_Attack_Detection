@@ -15,4 +15,11 @@ models/*.joblib
 
 # Environment and editor files
 .env
-.vscode/
+.vscode/venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+app_backup*.py
+.ipynb_checkpoints/
